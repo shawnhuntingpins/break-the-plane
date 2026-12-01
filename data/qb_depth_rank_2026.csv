@@ -1,13 +1,13 @@
 team,gsis_id,player_name,pos_rank
 ARI,00-0041561,Carson Beck,1
-ARI,00-0026300,Josh Johnson,2
-ARI,00-0041203,Joey Aguilar,3
+ARI,00-0039577,Kedon Slovis,2
+ARI,00-0026300,Josh Johnson,3
 ATL,00-0039917,Michael Penix Jr.,1
-ATL,00-0036212,Tua Tagovailoa,2
-ATL,00-0027973,Andy Dalton,3
+ATL,00-0027973,Andy Dalton,2
+ATL,00-0041194,Jack Strand,3
 BAL,00-0033119,Jacoby Brissett,1
 BAL,00-0040981,Joe Fagnano,2
-BAL,00-0039577,Kedon Slovis,3
+BAL,00-0034796,Lamar Jackson,3
 BUF,00-0034857,Josh Allen,1
 BUF,00-0034577,Kyle Allen,2
 CAR,00-0039150,Bryce Young,1
@@ -18,9 +18,9 @@ CHI,00-0038416,Tyson Bagent,2
 CHI,00-0028986,Case Keenum,3
 CIN,00-0036442,Joe Burrow,1
 CIN,00-0026158,Joe Flacco,2
-CLE,00-0033537,Deshaun Watson,1
-CLE,00-0040668,Shedeur Sanders,2
-CLE,00-0040704,Dillon Gabriel,3
+CLE,00-0040668,Shedeur Sanders,1
+CLE,00-0040704,Dillon Gabriel,2
+CLE,00-0041092,Taylen Green,3
 DAL,00-0033077,Dak Prescott,1
 DAL,00-0037077,Sam Howell,2
 DEN,00-0039732,Bo Nix,1
@@ -35,6 +35,7 @@ HOU,00-0036898,Davis Mills,2
 HOU,00-0040211,Graham Mertz,3
 IND,00-0039164,Anthony Richardson Sr.,1
 IND,00-0040206,Riley Leonard,2
+IND,00-0036679,Shane Buechele,3
 JAX,00-0036971,Trevor Lawrence,1
 JAX,00-0040234,Quinn Ewers,2
 KC,00-0033873,Patrick Mahomes,1
@@ -45,7 +46,7 @@ LA,00-0039107,Stetson Bennett IV,2
 LA,00-0041568,Ty Simpson,3
 LAC,00-0036355,Justin Herbert,1
 LAC,00-0040464,DJ Uiagalelei,2
-LAC,00-0037012,Trey Lance,3
+LAC,00-0035100,Jake Browning,3
 LV,00-0041562,Fernando Mendoza,1
 LV,00-0038579,Aidan O'Connell,2
 MIA,00-0040014,Kyle McCord,1
@@ -68,9 +69,9 @@ NYJ,00-0041056,Cade Klubnik,2
 PHI,00-0039398,Joe Milton III,1
 PHI,00-0038400,Tanner McKee,2
 PHI,00-0040891,Cole Payton,3
-PIT,00-0023459,Aaron Rodgers,1
-PIT,00-0034771,Mason Rudolph,2
-PIT,00-0040203,Will Howard,3
+PIT,00-0034771,Mason Rudolph,1
+PIT,00-0040203,Will Howard,2
+PIT,00-0041565,Drew Allar,3
 SEA,00-0034869,Sam Darnold,1
 SEA,00-0035704,Drew Lock,2
 SEA,00-0040673,Jalen Milroe,3
